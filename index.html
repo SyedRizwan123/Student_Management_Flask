@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Management</title>
+  <!-- ✅ Load CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>📚 Student Management</h1>
+
+  <div>
+    <button onclick="fetchStudents()">Show All Students</button>
+  </div>
+
+  <div id="students"></div>
+
+  <h2>Add New Student</h2>
+  <form id="studentForm">
+    <input type="number" id="id" placeholder="ID" required>
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="text" id="course" placeholder="Course" required>
+    <button type="submit">Add</button>
+  </form>
+
+  <!-- ✅ Load JS -->
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
